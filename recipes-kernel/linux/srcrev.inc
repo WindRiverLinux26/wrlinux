@@ -68,4 +68,4 @@ LINUX_VERSION:kb-v6.18-standard-xlnx-soc = "6.18.59"
 
 # yocto-kernel-cache entries
 KERNEL_CACHE_BRANCH_6.18 = "yocto-6.18"
-SRCREV_meta_6.18 = "cf1eb35154969907fb08e980fe6d1881c97d6a97"
+SRCREV_meta_6.18 = "5e8fb3c200e13d9a7959bdafc172ca89567b0b3a"
